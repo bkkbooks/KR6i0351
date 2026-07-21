@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6i0351_000.yaml, hash: 'sha256:bd8811e4e5b78af3d078391cf35e1346b2dca124f6280bef8a1bdb67e8c58003'}
+  - {seq: 0, filename: KR6i0351_000.yaml, hash: 'sha256:52379a6c470bb500cbfe9650f525c02d725f446884311904bd8cffc83ad17db4'}
   - {seq: 1, filename: KR6i0351_001.yaml, hash: 'sha256:e3ef82d7dd325fef0c21c7e66b10ea8d75684d152229f0704c14f034df6948bb'}
   - {seq: 2, filename: KR6i0351_002.yaml, hash: 'sha256:4e1f22943bf1770648edbd7dd2d6979f5bbf4d09d9ca0334cebcbec24c294e45'}
   - {seq: 3, filename: KR6i0351_003.yaml, hash: 'sha256:65bf0fc183315cca524c33a863aca8dde63afbd15b650c1ea15cbf1af74c36da'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 7, filename: KR6i0351_007.yaml, hash: 'sha256:2f00984c4713dd797492de4a478fa925a214beb9199ccc779d985f7600d7166e'}
   - {seq: 8, filename: KR6i0351_008.yaml, hash: 'sha256:e73130ceb889be8780e241fb9eda2c9391806418603ac9d2b013790a16a3c439'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0351_000.markers.yaml, hash: 'sha256:8d34932c823619d846dc70f3b01ced23776d63a4fff0de65d2bdcd097f4161b6'}
+  - {seq: 0, role: markers, filename: assets/KR6i0351_000.markers.yaml, hash: 'sha256:8778d55731335d11383c8bc8336a1c867a2c56a89550ffdfa8aa64e2ea93ba45'}
   - {seq: 1, role: markers, filename: assets/KR6i0351_001.markers.yaml, hash: 'sha256:cc3f2369a8ce9e78d998e386572b9f679af1b2f36325023f48b139aa2f67cd35'}
   - {seq: 2, role: markers, filename: assets/KR6i0351_002.markers.yaml, hash: 'sha256:1ba6c4873b26191becd2bd0349e77fda39cb646c11e41611233cc8ffd8b7457c'}
   - {seq: 3, role: markers, filename: assets/KR6i0351_003.markers.yaml, hash: 'sha256:0ff670928a8c121fa2feeaeef68dd4ef77e880bb1acd8000841c771b65a910ff'}
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6i0351_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 334-A 楞伽阿䟦多羅寶經心印科文
@@ -55,7 +55,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6i0351_X_000-mulu-2
     span:
-    - front
+    - body
     - 2613
     - 2613
   label: No. 334-B 楞伽心印緣起
@@ -191,7 +191,7 @@ table_of_contents:
   label: 楞伽阿䟦多羅寶經心印卷八
   type: juan
   level: 1
-hash: sha256:cd044765ea426a7fc9bb785192e1493e6a21fc1e25e685c46f01354f2098509b
+hash: sha256:1a0f1f877c2d455c7c3915a2a55b6af137830755b49783daf750eedac07f9978
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
